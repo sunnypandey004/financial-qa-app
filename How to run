@@ -1,0 +1,13 @@
+How to Run:
+
+Open the ipynb file using an appropriate app. 
+
+Run the code cells one by one 
+
+StreamLit run app.py will keep running in background so do not try to stop it.
+
+If necessary to stop run it in last.
+
+Use the ngrok tunnel link to Launch the webpage.
+
+Page response is sluggish.
